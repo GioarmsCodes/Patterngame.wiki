@@ -81,12 +81,10 @@ mostrare) da far vedere in quel momento , il segnale se far
 vedere a schermo e il segnale che indica la fine della 
 mostra del pattern.
 Il tunnel [Round da mostrare] va all’interno del 
-Mod_Vide
-o
+Mod_Video
 (4) che codifica il numero da mostrare in output 
 video per una matrice 16x16.
-Mod_Lif
-e : modulo che riceve un input again e da il 
+Mod_Life : modulo che riceve un input again e da il 
 commando a Mod_Video control di far rivedere l’intera
 sequenza a schermo.
 
