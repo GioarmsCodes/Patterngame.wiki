@@ -68,8 +68,7 @@ Mod_Round
 (
 1),Mod_Video control
 (2)
-,Mod_Lif
-e
+,Mod_Life
 (3).
 Mod_Round : è un counter un po’ modificato, che dice al 
 Gestore output video quanti quadrati far vedere.
