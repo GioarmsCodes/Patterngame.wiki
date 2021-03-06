@@ -1,4 +1,4 @@
-## Welcome to Pattern Memory Game site
+### Welcome to Pattern Memory Game site
 
 
 ### In cosa consiste il progetto?
@@ -24,11 +24,11 @@ volte, in seguito del quale il tasto avrà la funzione di bottone di resa.
 ![image](https://user-images.githubusercontent.com/75253452/110202193-5a7ffa80-7e67-11eb-9572-d68e5db37781.png)
 
 
-### Scelte progettuali
+# Scelte progettuali
 ## • Il Progetto è suddiviso in 3 parti :
-# • Generazione pattern
-# • Mostra a schermo
-# • Controllo Input
+### • Generazione pattern
+### • Mostra a schermo
+### • Controllo Input
 
 
 ### Generazione pattern
